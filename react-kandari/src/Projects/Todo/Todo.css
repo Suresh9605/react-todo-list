@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+}
+
+/* main card */
+.todo-container {
+  width: 360px;
+  background: linear-gradient(135deg, #0f4c75, #3282b8);
+  padding: 25px 20px;
+  border-radius: 12px;
+}
+
+/* title */
+.todo-container h1 {
+  color: #000;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* form row */
+.form form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+}
+
+/* input */
+.todo-input {
+  width: 220px;
+  height: 40px;
+  padding: 0 15px;
+  border-radius: 25px 0 0 25px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* add button */
+.todo-btn {
+  height: 40px;
+  padding: 0 20px;
+  border-radius: 25px;
+  border: none;
+  background-color: #5cc2a2;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 0 25px 25px 0;
+}
+
+/* list section */
+.myUnOrdList {
+  margin-top: 20px;
+}
+
+.myUnOrdList ul {
+  list-style: none;
+}
+
+/* list item */
+.todo-item {
+  background: white;
+  margin-bottom: 12px;
+  padding: 10px 15px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+}
+
+/* text */
+.todo-item span {
+  flex: 1;
+  font-size: 15px;
+}
+
+/* buttons */
+.check-btn,
+.delete-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  margin-left: 8px;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* icons */
+.check-btn svg {
+  color: green;
+  font-size: 22px;
+}
+
+.delete-btn svg {
+  color: red;
+  font-size: 22px;
+}
+
+
+.date-time {
+  text-align: center;
+  margin: 10px 0 20px;
+  font-size: 14px;
+  color: #f1f5f9;
+}
+
+.clear-btn {
+  display: flex;
+  margin:  20px auto;
+  justify-content: center;
+  background-color: #f1f5f9;
+  color: #000;
+  padding: 20px 20px;
+  border-radius: 12px;
+  width: 120px;
+  font-size: 21px;
+  margin-top: 10px;
+ cursor: pointer;
+ transition: 0.3s;
+ height: 60px;
+ align-items: center;
+}
+
+.clear-btn:hover {
+  background-color: red;
+  transform: scale(1.05);
+}   
+
+.checkList{
+text-decoration: line-through;
+}
+
+.notCheckList{
+text-decoration: none;
+}
+
+

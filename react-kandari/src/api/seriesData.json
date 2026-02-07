@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Dear Comrade",
+    "rating": "8.3",
+    "description": "A romantic drama movie",
+    "genre": "Romance",
+    "cast": "Vijay, Rashmika",
+    "watch_url": "https://youtube.com",
+    "img_url": "/images/dear-comrade.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "Bahubali",
+    "rating": "8.0",
+    "description": "An epic historical action movie",
+    "genre": "Action, Drama",
+    "cast": "Prabhas, Rana Daggubati, Anushka Shetty",
+    "watch_url": "https://youtube.com",
+    "img_url": "/images/bahubali.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Harry Potter",
+    "rating": "8.6",
+    "description": "A fantasy movie series about a young wizard",
+    "genre": "Fantasy, Adventure",
+    "cast": "Daniel Radcliffe, Emma Watson",
+    "watch_url": "https://youtube.com",
+    "img_url": "/images/harry-potter.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "Indori Ishq",
+    "rating": "7.0",
+    "description": "A modern-day romantic web series",
+    "genre": "Romance, Drama",
+    "cast": "Ritvik Sahore",
+    "watch_url": "https://youtube.com",
+    "img_url": "/images/indori-ishq.jpeg"
+  }
+]
